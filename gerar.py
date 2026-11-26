@@ -174,6 +174,7 @@ p.nota {{ color:var(--cinza); font-size:15px; margin-top:4px }}
 @media (max-width:760px) {{ .duas {{ grid-template-columns:1fr }} }}
 svg {{ width:100%; height:auto; font-family:system-ui, sans-serif; display:block }}
 #mapa {{ height:520px; border:1px solid var(--linha) }}
+#mapa .leaflet-tile-pane {{ filter: grayscale(1) contrast(.9) brightness(1.05) }}
 .legenda {{ display:flex; flex-wrap:wrap; gap:14px; font:13px system-ui, sans-serif; margin:10px 0 0 }}
 .legenda i {{ display:inline-block; width:22px; height:10px; margin-right:6px; vertical-align:middle; border:1px solid #0003 }}
 table {{ width:100%; border-collapse:collapse; font:15px system-ui, sans-serif }}
@@ -258,8 +259,8 @@ const C = {cores_js};
 function cor(k) {{ let c = C[0][1]; for (const [lo, cc] of C) if (k >= lo) c = cc; return c; }}
 try {{
   const m = L.map('mapa');
-  L.tileLayer('https://{{s}}.basemaps.cartocdn.com/light_all/{{z}}/{{x}}/{{y}}{{r}}.png',
-    {{ maxZoom: 20, attribution: '© OpenStreetMap · © CARTO' }}).addTo(m);
+  L.tileLayer('https://tile.openstreetmap.org/{{z}}/{{x}}/{{y}}.png',
+    {{ maxZoom: 19, attribution: '© colaboradores do <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }}).addTo(m);
   L.polyline(P.map(p => [p[0], p[1]]), {{ color: '#1a1a1a', weight: 9 }}).addTo(m);
   for (let i = 0; i < P.length - 1; i++)
     L.polyline([[P[i][0], P[i][1]], [P[i+1][0], P[i+1][1]]], {{ color: cor(P[i][2]), weight: 6, opacity: 1 }})
