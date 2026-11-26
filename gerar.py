@@ -323,7 +323,7 @@ o mais rápido foi {int(mais_rapida['a'])}–{int(mais_rapida['b'])} m ({f(mais_
 <footer>
 Joaquim Paulino (Quim Manel) · Mestrado em Educação em Informática ·
 Dados recolhidos com phyphox (Samsung Galaxy A56) · Página gerada com Python (pandas, numpy) a partir de <code>gerar.py</code> ·
-Mapa de fundo © colaboradores do OpenStreetMap.
+Mapa de fundo © colaboradores do OpenStreetMap.<br><a href="Caderno_Executado_do_Passeio.html">Caderno executado (HTML)</a> · <a href="Caderno_do_Passeio.ipynb" download>Notebook Python (.ipynb)</a> · <a href="https://github.com/QuimManel/Passeio">Código e dados no GitHub</a>
 </footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
