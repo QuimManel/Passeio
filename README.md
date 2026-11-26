@@ -1,6 +1,6 @@
-# Sobe e desce — relevo e ritmo de um passeio
+# Passeio em Ribamar, pagar propinas e comprar pão
 
-A pergunta é se o relevo explica o ritmo de um passeio a pé, sem contar as paragens. Os dados são de um passeio de cerca de 730 m e 10 minutos, com duas paragens (levantar dinheiro e comprar pão), registado a 26 de novembro de 2026 com a app phyphox num Samsung Galaxy A56.
+A pergunta é se o relevo explica o ritmo de um passeio a pé, sem contar as paragens. Os dados são de um passeio de cerca de 730 m e 10 minutos, em Ribamar, com duas paragens (pagar propinas e comprar pão), registado a 26 de novembro de 2026 com a app phyphox num Samsung Galaxy A56.
 
 - `index.html` — a página final, com o traçado, um mapa interativo, o perfil de relevo e velocidade, as parciais de 50 m, um resumo por tipo de terreno e as paragens detetadas automaticamente.
 - `gerar.py` — o script Python (pandas, numpy) que lê os dados, deteta as paragens e gera o `index.html`.

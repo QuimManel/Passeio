@@ -12,7 +12,7 @@ d.columns = ["t", "lat", "lon", "alt", "altw", "v", "dir", "dist", "hacc", "vacc
 d["v"] = d.v.fillna(0)
 
 # nomes das paragens (pela ordem em que acontecem)
-NOMES_PARAGENS = ["levantar dinheiro", "comprar pão"]
+NOMES_PARAGENS = ["pagar propinas", "comprar pão"]
 
 # ---------- paragens: velocidade (média de 5 s) abaixo de 0,3 m/s durante 10 s ou mais ----------
 vs = d.v.rolling(5, center=True, min_periods=1).mean()
@@ -211,7 +211,7 @@ html = f"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sobe e desce · Relevo e ritmo de um passeio</title>
+<title>Passeio em Ribamar, pagar propinas e comprar pão</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
 :root {{ --tinta:#1a1a1a; --cinza:#6b625c; --papel:#faf7f2; --linha:#e3ddd5; --acento:#c0392b; }}
@@ -248,8 +248,8 @@ a {{ color:var(--acento) }}
 </head>
 <body>
 <header>
-  <div class="kicker">Caderno de campo · Passeio · 26 nov 2026</div>
-  <h1>Sobe e desce</h1>
+  <div class="kicker">Caderno de campo · Ribamar · 26 nov 2026</div>
+  <h1>Passeio em Ribamar, pagar propinas e comprar pão</h1>
   <p class="sub">Será que o relevo explica o ritmo de um passeio a pé — tirando as paragens?</p>
 </header>
 <main>
